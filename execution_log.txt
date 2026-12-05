@@ -1,0 +1,9 @@
+CUDA Batch Image Smoothing
+GPU: Tesla T4
+
+========== RESULTS ==========
+Total Images Processed: 100
+Failed Images: 0
+Total GPU Kernel Time: 4.91654 ms
+Total Execution Time: 524.639 ms
+=============================
