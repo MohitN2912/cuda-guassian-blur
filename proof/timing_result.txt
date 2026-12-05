@@ -1,0 +1,7 @@
+Performance Results - 5x5 Gaussian Blur
+
+GPU: NVIDIA Tesla T4
+Images Processed: 100
+Failed Images: 0
+GPU Kernel Time: 10.3367 ms
+Total Execution Time: 461.723 ms

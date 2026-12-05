@@ -1,0 +1,7 @@
+CUDA 5x5 Gaussian Blur - Build Result
+
+Command: make clean && make
+Compiler: NVCC
+Standard: C++17
+Build Status: SUCCESS
+Exit Code: 0
